@@ -10,8 +10,14 @@ interface ProjectCardProps {
   project: Project;
 }
 
+function storeLabel(url: string): string {
+  if (url.includes("apps.apple.com")) return "App Store";
+  if (url.includes("play.google.com")) return "Google Play";
+  return "Store";
+}
+
 function resolveLiveLink(project: Project): { url: string; label: string } | null {
-  if (project.links.store) return { url: project.links.store, label: "Store" };
+  if (project.links.store) return { url: project.links.store, label: storeLabel(project.links.store) };
   if (project.links.live) return { url: project.links.live, label: "Live" };
   if (project.links.figma) return { url: project.links.figma, label: "Figma" };
   return null;
@@ -87,7 +93,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
             </div>
           )}
 
-          <div className="mt-auto flex items-center gap-3 pt-2">
+          <div className="mt-auto flex flex-wrap items-center gap-3 pt-2">
             <a
               href={githubLink}
               target={githubLink ? "_blank" : undefined}
@@ -118,6 +124,17 @@ export function ProjectCard({ project }: ProjectCardProps) {
               <Icon name="ExternalLink" size={14} />
               {liveLink?.label ?? "Live"}
             </a>
+            {project.links.play && project.links.play !== liveLink?.url && (
+              <a
+                href={project.links.play}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface-2 px-3 py-1.5 text-xs font-medium text-content transition-colors hover:border-brand/50"
+              >
+                <Icon name="ExternalLink" size={14} />
+                Google Play
+              </a>
+            )}
           </div>
         </div>
       </TiltCard>

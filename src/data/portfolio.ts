@@ -61,6 +61,7 @@ export interface ProjectLinks {
   github?: string;
   live?: string;
   store?: string;
+  play?: string;
   figma?: string;
 }
 
@@ -473,13 +474,14 @@ export const projects: Project[] = [
     id: "chassis",
     title: "Chassis Doctor",
     description:
-      "Motorsport setup diagnostics app that helps drivers and engineers analyse chassis behaviour. Built on Supabase (PostgreSQL with RLS) with Gemini AI-powered setup recommendations, Stripe payments and PDF report generation. Bundled with a structured setup learning hub of courses and TestFlight-based testing cycles.",
-    tech: ["Flutter", "Supabase", "Stripe", "Gemini AI", "PDF Reports"],
+      "Motorsport setup diagnostics app, live on the App Store and Google Play, that helps drivers and engineers fix handling problems. Built on Supabase (PostgreSQL with RLS) with Gemini AI-powered setup recommendations, Stripe payments, RevenueCat in-app subscriptions and PDF report generation. Bundled with a structured setup learning hub of courses and TestFlight-based testing cycles.",
+    tech: ["Flutter", "Supabase", "RevenueCat", "Stripe", "Gemini AI"],
     period: "Oct 2025 - Present",
     company: "Infinity Softwares",
     image: "/images/project-chassis.png",
     links: {
-      store: "https://apps.apple.com/us/app/chassis-doctor/id6752336932",
+      store: "https://apps.apple.com/app/id6752336932",
+      play: "https://play.google.com/store/apps/details?id=com.chassisdoctor.app",
       figma:
         "https://www.figma.com/design/yV6nTZizB8HmBqFA7g05HI/Motorsport?node-id=0-1&p=f&t=Tc0YSu0BilCdPCFn-0",
     },
