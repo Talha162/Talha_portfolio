@@ -12,7 +12,7 @@ export function Experience() {
       <SectionHeading
         eyebrow="Experience"
         title="Where I've built"
-        description="3+ years shipping production Flutter apps across two engineering teams."
+        description="5+ years building Flutter apps for Android and iOS, including 3+ years in product teams."
       />
 
       <ol className="relative flex flex-col gap-10 border-l border-border pl-8 sm:pl-10">

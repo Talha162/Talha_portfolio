@@ -118,7 +118,7 @@ export const socials: SocialLink[] = [
   { label: "GitHub", url: "https://github.com/Talha162", icon: "Github" },
   {
     label: "LinkedIn",
-    url: "https://www.linkedin.com/in/muhammad-talha-42b1ab315/",
+    url: "https://www.linkedin.com/in/muhammadtalha-42b1ab315",
     icon: "Linkedin",
   },
   {
@@ -138,19 +138,19 @@ export const profile: Profile = {
   name: "Muhammad Talha",
   firstName: "Talha",
   titles: [
-    "Flutter Developer & Mobile App Developer",
-    "Mobile App Architect",
-    "Cross-Platform Engineer",
+    "Senior Flutter Developer",
+    "Mobile App Developer (iOS & Android)",
+    "Mobile App Development Specialist",
   ],
-  location: "Islamabad, Pakistan",
+  location: "Peshawar, Pakistan",
   email: "talha.cusit.pk@gmail.com",
   phone: "(+92) 302-5232179",
-  linkedin: "https://www.linkedin.com/in/muhammad-talha-42b1ab315/",
+  linkedin: "https://www.linkedin.com/in/muhammadtalha-42b1ab315",
   github: "https://github.com/Talha162",
   resumeUrl: "/Talha_CV.pdf",
   summary:
-    "Flutter Developer with 3+ years of experience and 18+ cross-platform Android and iOS apps worked on across food delivery, healthcare, fintech, and construction domains, with multiple apps published on the Play Store and App Store. Specialized in scalable mobile architecture (Clean Architecture, Riverpod/GetX), real-time and offline-first systems, and payment integrations (Stripe, RevenueCat, Easypaisa). Proven track record integrating AI features (OpenAI, Gemini), Google Maps, and native SDKs, with end-to-end ownership from architecture to store release.",
-  availability: "Available for new opportunities",
+    "Flutter developer with 5+ years of experience building mobile apps for Android and iOS, including 3+ years in product teams. I have published apps on Google Play and the App Store in healthcare, fintech, food delivery and construction. I work mainly on Clean Architecture codebases with Riverpod, Firebase and Supabase, and I handle payments, real-time features, offline sync, OpenAI and Gemini integrations, and store releases. Open to senior Flutter and mobile roles, remote, hybrid or on-site.",
+  availability: "Open to senior Flutter & mobile roles",
 };
 
 export const aboutSpecialties: string[] = [
@@ -163,10 +163,10 @@ export const aboutSpecialties: string[] = [
 ];
 
 export const stats: StatItem[] = [
-  { id: "experience", label: "Years Experience", value: 3, suffix: "+" },
-  { id: "projects", label: "Projects Completed", value: 22, suffix: "+" },
-  { id: "apps", label: "Apps Published", value: 8, suffix: "+" },
-  { id: "companies", label: "Companies Worked", value: 2, suffix: "" },
+  { id: "experience", label: "Years with Flutter", value: 5, suffix: "+" },
+  { id: "apps", label: "Apps Delivered", value: 18, suffix: "+" },
+  { id: "product", label: "Years in Product Teams", value: 3, suffix: "+" },
+  { id: "companies", label: "Companies Worked", value: 3, suffix: "" },
 ];
 
 export const skillGroups: SkillGroup[] = [
@@ -265,18 +265,31 @@ export const skillGroups: SkillGroup[] = [
 
 export const experiences: Experience[] = [
   {
-    id: "infinity",
-    role: "Flutter Developer",
-    company: "Infinity Softwares Company",
-    location: "Islamabad",
-    period: "Sep 2025 — Present",
+    id: "aisystems",
+    role: "Mobile App Development Specialist",
+    company: "AI Systems",
+    location: "Peshawar",
+    period: "Nov 2026 — Present",
     type: "Full-time",
     highlights: [
-      "Lead development and maintenance of production Flutter apps for Android and iOS using Clean Architecture across multiple client products.",
-      "Architected real-time chat, push notifications, Google Maps, Stripe/RevenueCat payments, PDF annotation (PDFTron), and offline-first sync features.",
-      "Integrated AI-powered features (OpenAI and Gemini APIs) including diagnostic summaries and in-app assistants, reducing manual workflows for end users.",
-      "Own the full release pipeline: CI/CD (GitHub Actions), TestFlight beta cycles, Play Console and App Store Connect submissions.",
-      "Collaborate with designers, backend engineers, and QA in agile sprints, reviewing code and mentoring junior developers.",
+      "Build Flutter apps for Android and iOS on Clean Architecture with Riverpod.",
+      "Integrate Firebase, Supabase, REST APIs and AI services into production mobile products.",
+      "Handle architecture, feature development and store releases.",
+    ],
+    tags: ["Flutter", "Riverpod", "Clean Architecture", "Firebase", "Supabase", "AI"],
+  },
+  {
+    id: "infinity",
+    role: "Senior Flutter Developer",
+    company: "Infinity Softwares",
+    location: "Islamabad",
+    period: "Sep 2025 — Nov 2026",
+    type: "Full-time",
+    highlights: [
+      "Led Flutter development across multiple client apps on Clean Architecture. Shipped Manifesto MD to both stores.",
+      "Built real-time chat, push notifications, Maps, Stripe and RevenueCat payments, PDFTron annotation, offline-first sync, and OpenAI/Gemini features.",
+      "Cleaned up vibe-coded client apps by moving them to Clean Architecture, removing dead code and fixing issues before store release.",
+      "Owned the release pipeline (GitHub Actions, TestFlight, Play Console, App Store Connect). Reviewed code and mentored junior developers.",
     ],
     tags: [
       "Flutter",
@@ -297,9 +310,9 @@ export const experiences: Experience[] = [
     period: "Feb 2023 — Sep 2025",
     type: "Full-time",
     highlights: [
-      "Delivered 8+ cross-platform Flutter applications across food delivery, education, fintech, and management domains, from requirements to store release.",
+      "Delivered 8+ cross-platform Flutter apps from requirements to store release across food delivery, education, fintech and management.",
       "Built real-time order tracking with Google Maps and live location sharing for two production food-delivery platforms.",
-      "Implemented secure authentication, role-based access control, Stripe payments, and Firebase Cloud Functions for production apps.",
+      "Implemented secure authentication, role-based access control, Stripe payments, and server-side logic in Firebase Cloud Functions.",
     ],
     tags: [
       "Flutter",
@@ -310,6 +323,19 @@ export const experiences: Experience[] = [
       "RBAC",
     ],
   },
+  {
+    id: "freelance",
+    role: "Freelance Mobile App Developer",
+    company: "Fiverr & Upwork",
+    location: "Remote",
+    period: "Jan 2021 — Present",
+    type: "Freelance",
+    highlights: [
+      "Delivered 18+ Flutter apps for international clients, covering UI, real-time features, Firebase/Supabase backends and store deployment.",
+      "Wrote scope documents with each client before starting, so projects stayed within budget and timeline.",
+    ],
+    tags: ["Flutter", "Firebase", "Supabase", "Store Deployment"],
+  },
 ];
 
 export const education: EducationItem[] = [
@@ -318,7 +344,7 @@ export const education: EducationItem[] = [
     degree: "MS in Computer Science (MSCS)",
     institution: "National University of Computer & Emerging Sciences (FAST-NUCES)",
     location: "Islamabad",
-    period: "2025 — Present",
+    period: "Feb 2026 — Present",
   },
   {
     id: "bscs",
@@ -431,8 +457,8 @@ export const projects: Project[] = [
     id: "manifesto",
     title: "Manifesto MD",
     description:
-      "Clinical reference and decision support app built for healthcare professionals. Features Firebase Auth, Firestore, Storage, and push notifications. Integrated AI-assisted diagnostic summaries and subscription workflows with RevenueCat. Managed full release cycle through Google Play Console, TestFlight, and App Store Connect.",
-    tech: ["Flutter", "Firebase", "RevenueCat", "AI Diagnostics", "Push Notifications"],
+      "Clinical reference and decision support app built for healthcare professionals, live on Google Play and the App Store. Features Firebase Auth, Firestore, Storage, and push notifications. Integrated Gemini diagnostic summaries and subscription workflows with RevenueCat. Managed full release cycle through Google Play Console, TestFlight, and App Store Connect.",
+    tech: ["Flutter", "Firebase", "Gemini", "RevenueCat", "Push Notifications"],
     period: "Nov 2025 - Present",
     company: "Infinity Softwares",
     image: "/images/project-manifesto.png",
@@ -447,8 +473,8 @@ export const projects: Project[] = [
     id: "chassis",
     title: "Chassis Doctor",
     description:
-      "Motorsport setup diagnostics app that helps drivers and engineers analyse chassis behaviour. Built on Supabase with Gemini AI-powered setup recommendations and PDF report generation. Bundled with a structured setup learning hub of courses and TestFlight-based testing cycles.",
-    tech: ["Flutter", "Supabase", "Gemini AI", "PDF Reports", "Learning Hub"],
+      "Motorsport setup diagnostics app that helps drivers and engineers analyse chassis behaviour. Built on Supabase (PostgreSQL with RLS) with Gemini AI-powered setup recommendations, Stripe payments and PDF report generation. Bundled with a structured setup learning hub of courses and TestFlight-based testing cycles.",
+    tech: ["Flutter", "Supabase", "Stripe", "Gemini AI", "PDF Reports"],
     period: "Oct 2025 - Present",
     company: "Infinity Softwares",
     image: "/images/project-chassis.png",
@@ -464,8 +490,8 @@ export const projects: Project[] = [
     id: "docusite",
     title: "DocuSite",
     description:
-      "Cloud-synced field documentation system for construction teams, built around the native PDFTron SDK for PDF annotation, markup, and structured report generation. Uses GetX state management with role-based access, push notifications, and TestFlight distribution for iOS.",
-    tech: ["Flutter", "GetX", "PDFTron SDK", "Cloud Sync", "Push Notifications"],
+      "Offline-first field documentation system for construction teams that syncs to the cloud when back online, built around the native PDFTron SDK for PDF annotation, markup, and structured report generation. Uses GetX state management with role-based access, push notifications, and TestFlight distribution for iOS.",
+    tech: ["Flutter", "Offline-First Sync", "PDFTron SDK", "Method Channels", "GetX"],
     period: "Sep 2025 - Dec 2025",
     company: "Infinity Softwares",
     image: "/images/project-docusite.png",
